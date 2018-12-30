@@ -1,0 +1,1 @@
+![Diagramme de SWOT](![diagrammedeswot](https://user-images.githubusercontent.com/45240555/50550604-dc66ae80-0c73-11e9-8425-8386d41ccb52.PNG))
